@@ -1,0 +1,13 @@
+{
+  "name": "Speed Demon II: Golden Gate Grand Prix",
+  "description": "免费的线上性能黑客松：1 到 4 人一队，和 AI 编程智能体一起，让 Lua、Perl、Tcl 等 36 种没有 JIT 的语言跑得更快。每次 push 决定队伍赛车的速度，赛车绕旧金山跑 48 小时，实时 3D，在浏览器和直播里观看。北京时间 1 月 29 日 23:00 开幕，正值寒假。",
+  "startDate": "2027-01-29",
+  "endDate": "2027-02-01",
+  "city": "线上",
+  "country": "全球",
+  "format": "online",
+  "url": "https://speeddemon.dev/2027/cn/?utm_source=techevent-cn",
+  "tags": ["hackathon", "ai", "performance", "online"],
+  "organizer": "Hackathon Raptors",
+  "sources": ["https://speeddemon.dev/2027/"]
+}
